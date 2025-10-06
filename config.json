@@ -1,0 +1,21 @@
+{
+  "sql_server": {
+    "server": "localhost",
+    "database": "ECommerceDemo",
+    "username": "sa",
+    "password": "YourPassword123!",
+    "use_windows_auth": false
+  },
+  "aurora": {
+    "endpoint": "your-aurora-cluster.cluster-xyz.us-east-1.rds.amazonaws.com",
+    "database": "ECommerceDemo",
+    "username": "admin",
+    "password": "YourAuroraPassword123!"
+  },
+  "output_dirs": {
+    "inventory": "./inventory_output",
+    "tests": "./validation-tests",
+    "reports": "./reports"
+  },
+  "custom_ddl_file": "./custom_objects.sql"
+}
